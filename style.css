@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: #000;
+    color: #fff;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 2rem;
+}
+
+header {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    letter-spacing: 0.1em;
+}
+
+.subtitle {
+    font-size: 1rem;
+    opacity: 0.7;
+    letter-spacing: 0.05em;
+    margin-top: 0.3rem;
+}
+
+
+section {
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+    border-bottom: 1px solid #444;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.3rem;
+}
+
+p {
+    font-size: 0.95rem;
+    color: #ccc;
+    margin-bottom: 0.5rem;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skills span {
+    border: 1px solid #555;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.85rem;
+}
+
+.project {
+    border: 1px solid #444;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.project h3 {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+.project a {
+    color: #ff9500;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.project a:hover {
+    text-decoration: underline;
+}
+
+a {
+    color: #ff9500;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.cv-btn {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid #ff9500;
+    color: #ff9500;
+    text-decoration: none;
+}
+
+.cv-btn:hover {
+    background: #ff9500;
+    color: #000;
+}
+
+footer {
+    grid-column: 1 / -1;
+    text-align: center;
+    opacity: 0.5;
+    font-size: 0.8rem;
+    margin-top: 2rem;
+}
