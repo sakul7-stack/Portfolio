@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://kushal-kc.com.np/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<url><loc>https://blog.kushal-kc.com.np/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://plane.kushal-kc.com.np/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+<url><loc>https://sonde.kushal-kc.com.np/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+<url><loc>https://archive.kushal-kc.com.np/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://ping.kushal-kc.com.np/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://status.kushal-kc.com.np/</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://3d.kushal-kc.com.np/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://iwser.kushal-kc.com.np/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://flash.kushal-kc.com.np/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+</urlset>

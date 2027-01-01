@@ -1,95 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kushal K.C.</title>
-    <meta name="theme-color" content="#000000">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="profilephoto.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kushal K.C. — Embedded Systems & Web Developer | Computer Engineering Student, Nepal</title>
+<meta name="description" content="Portfolio of Kushal K.C., an undergraduate Computer Engineering student at Pulchowk Campus (IOE-TU) building embedded systems and web projects — including a real-time ADS-B plane tracker, a radiosonde tracker, and a Nepal newspaper archive.">
+<meta name="keywords" content="Kushal K.C., embedded systems, web development, ADS-B decoder, radiosonde tracker, Pulchowk Campus, computer engineering, Nepal">
+<meta name="author" content="Kushal K.C.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://kushal-kc.com.np/">
+<meta name="theme-color" content="#3a1218">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kushal-kc.com.np/">
+<meta property="og:title" content="Kushal K.C. — Embedded Systems & Web Developer">
+<meta property="og:description" content="Undergraduate Computer Engineering student building embedded systems and web projects: real-time ADS-B plane tracking, radiosonde tracking, and more.">
+<meta property="og:image" content="https://kushal-kc.com.np/profilephoto.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:url" content="https://kushal-kc.com.np/">
+<meta name="twitter:title" content="Kushal K.C. — Embedded Systems & Web Developer">
+<meta name="twitter:description" content="Undergraduate Computer Engineering student building embedded systems and web projects: real-time ADS-B plane tracking, radiosonde tracking, and more.">
+<meta name="twitter:image" content="https://kushal-kc.com.np/profilephoto.png">
+<meta name="twitter:site" content="@sakulkc">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Kushal K.C.","alternateName":["Kushal KC","Kushal Kc"],"url":"https://kushal-kc.com.np/","image":"https://kushal-kc.com.np/profilephoto.png","jobTitle":"Computer Engineering Student","knowsAbout":["Embedded Systems","Web Development","ADS-B","Radiosonde Tracking","Computer Engineering","Nepal"],"affiliation":{"@type":"CollegeOrUniversity","name":"Pulchowk Campus, Institute of Engineering, Tribhuvan University"},"email":"mailto:kcsakul10@gmail.com","sameAs":["https://github.com/sakul7-stack","https://x.com/sakulkc","https://blog.kushal-kc.com.np/"]}
+</script>
+
+<link rel="preload" as="image" href="wide.webp" media="(min-aspect-ratio:5/4)" fetchpriority="high">
+<link rel="preload" as="image" href="mobile.webp" media="not all and (min-aspect-ratio:5/4)" fetchpriority="high">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f6ecd6;overflow-x:hidden}
+main{position:relative;width:100%}
+img{display:block;width:100%;height:auto;min-height:100vh;min-height:100dvh}
+#wide{display:none}
+@media (min-aspect-ratio:5/4){
+#tall{display:none}
+#wide{display:block;height:100vh;height:100dvh;min-height:40vw}
+#wide img{height:100%;min-height:0}
+}
+main a{position:absolute;border-radius:8px;-webkit-tap-highlight-color:transparent;transition:background-color .2s,box-shadow .2s}
+main a::after{content:"";position:absolute;left:6px;right:6px;bottom:0;height:4px;border-radius:3px;background:#dc143c;transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+main a:hover,main a:focus-visible,main a:active{background-color:rgba(220,20,60,.1);box-shadow:0 0 0 3px #003893,0 0 0 6px #fff,0 0 0 8px #dc143c}
+main a:hover::after,main a:focus-visible::after,main a:active::after{transform:scaleX(1)}
+main a:focus-visible{outline:2px solid #003893;outline-offset:9px}
+@media (prefers-reduced-motion:reduce){main a,main a::after{transition:none}}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.about{max-width:760px;margin:0 auto;padding:2.5rem 1.25rem 3rem;color:#3a1218;font-family:Georgia,serif;line-height:1.65}
+.about h2{font-size:1.4rem;margin-bottom:.75rem}
+.about p{margin-bottom:1rem}
+.about ul{list-style:none}
+.about li{margin-bottom:.4rem}
+.about a{color:#003893}
+</style>
 </head>
 <body>
-
-<div class="container">
-    <header>
-        <h1>Kushal K.C.</h1>
-        <div class="subtitle">I break things… mostly on purpose.</div>
-    </header>
-
-    <div class="left-column">
-        <section id="about">
-            <h2>About</h2>
-            <p>Undergraduate Computer Engineering.</p>
-            <p>Interested in Embedded systems & web development.</p>
-            <p>In my free time, i like planespotting.</p>
-        </section>
-
-        <section id="skills">
-            <h2>Skills</h2>
-            <div class="skills">
-                <span>Python</span>
-                <span>C/C++</span>
-                <span>JavaScript</span>
-                <span>Django</span>
-                <span>React</span>
-                <span>SQL</span>
-                <span>Git</span>
-                <span>HTML/CSS</span>
-                <span>MongoDB</span>
-                <span>Linux</span>
-            </div>
-        </section>
-
-        <section id="education">
-            <h2>Education</h2>
-            <p><strong>B.E. Computer Engineering</strong><br>
-            Pulchowk Campus, IOE-TU<br>
-            Expected 2027</p>
-        </section>
-
-        <section id="contact">
-            <h2>Contact</h2>
-            <p><a href="mailto:kcsakul10@gmail.com">kcsakul10@gmail.com</a></p>
-            <div class="contact-links">
-                <a href="https://github.com/sakul7-stack" target="_blank">GitHub</a>
-                <a href="https://x.com/sakulkc" target="_blank">Twitter</a>
-                <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
-            </div>
-            <!--a href="cv.pdf" download class="cv-btn">Download CV</a-->
-        </section>
-    </div>
-
-    <div class="right-column">
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="project">
-                <h3>ADSB Decoder</h3>
-                <p>Real-time plane tracking & 3D mapping</p>
-                <a href="https://plane.kushal-kc.com.np" target="_blank">View →</a>
-            </div>
-            <div class="project">
-                <h3>Object Tracking Turret</h3>
-                <p>YOLOv8 + servo camera object tracking</p>
-                <a href="https://github.com/sakul7-stack/Turrett" target="_blank">Github →</a>
-            </div>
-            <div class="project">
-                <h3>Nepal Archives</h3>
-                <p>Daily newspaper & headlines and Social Media archives</p>
-                <a href="https://archive.kushal-kc.com.np/" target="_blank">View →</a>
-            </div>
-            <div class="project">
-                <h3>3D Engine</h3>
-                <p>Custom 3D object renderer (OBJ/GLTF support)</p>
-                <a href="github.com/sakul7-stack/3DEngine" target="_blank">GitHub →</a>
-            </div>
-        </section>
-    </div>
-
-    <footer>
-        © 2026 Kushal K.C.
-    </footer>
-</div>
-
+<h1>Kushal K.C.</h1>
+<main id="wide">
+    <img src="wide.webp" width="1920" height="1200" loading="lazy" alt="Kushal K.C., undergraduate in Computer Engineering. Contact and project links follow.">
+    <a href="mailto:kcsakul10@gmail.com" aria-label="kcsakul10@gmail.com" title="kcsakul10@gmail.com" style="left:8.96%;top:50.25%;width:18.91%;height:4.42%"></a>
+    <a href="https://github.com/sakul7-stack" target="_blank" rel="noopener" aria-label="GitHub: sakul7-stack" title="GitHub: sakul7-stack" style="left:8.96%;top:54.83%;width:18.49%;height:3.92%"></a>
+    <a href="https://x.com/sakulkc" target="_blank" rel="noopener" aria-label="Twitter: @sakulkc" title="Twitter: @sakulkc" style="left:8.96%;top:59.42%;width:16.09%;height:4.17%"></a>
+    <a href="https://blog.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="Blog: blog.kushal-kc.com.np" title="Blog: blog.kushal-kc.com.np" style="left:8.96%;top:64.00%;width:24.38%;height:4.42%"></a>
+    <a href="cv.pdf" download="Kushal-KC-CV.pdf" aria-label="Download CV" title="Download CV" style="left:8.96%;top:69.08%;width:17.81%;height:6.58%"></a>
+    <a href="https://plane.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="ADS-B Decoder" title="ADS-B Decoder" style="left:53.75%;top:26.00%;width:36.35%;height:4.33%"></a>
+    <a href="https://archive.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="Nepal Archives" title="Nepal Archives" style="left:53.75%;top:32.00%;width:31.09%;height:4.42%"></a>
+    <a href="https://sonde.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="Sonde Tracker" title="Sonde Tracker" style="left:53.75%;top:38.00%;width:32.14%;height:4.33%"></a>
+    <a href="https://ping.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="Ping Pilot" title="Ping Pilot" style="left:53.75%;top:44.00%;width:27.34%;height:4.42%"></a>
+    <a href="https://github.com/sakul7-stack/Turrett" target="_blank" rel="noopener" aria-label="Object Turret" title="Object Turret" style="left:53.75%;top:50.00%;width:32.34%;height:4.42%"></a>
+    <a href="https://3d.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="3D Renderer" title="3D Renderer" style="left:53.75%;top:56.00%;width:32.40%;height:3.83%"></a>
+</main>
+<main id="tall">
+    <img src="mobile.webp" width="900" height="2550" loading="lazy" alt="Kushal K.C., undergraduate in Computer Engineering. Contact and project links follow.">
+    <a href="mailto:kcsakul10@gmail.com" aria-label="kcsakul10@gmail.com" title="kcsakul10@gmail.com" style="left:12.44%;top:28.31%;width:44.11%;height:2.20%"></a>
+    <a href="https://github.com/sakul7-stack" target="_blank" rel="noopener" aria-label="GitHub: sakul7-stack" title="GitHub: sakul7-stack" style="left:12.44%;top:30.98%;width:43.22%;height:1.96%"></a>
+    <a href="https://x.com/sakulkc" target="_blank" rel="noopener" aria-label="Twitter: @sakulkc" title="Twitter: @sakulkc" style="left:12.44%;top:33.65%;width:37.56%;height:2.12%"></a>
+    <a href="https://blog.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="Blog: blog.kushal-kc.com.np" title="Blog: blog.kushal-kc.com.np" style="left:12.44%;top:36.31%;width:57.00%;height:2.20%"></a>
+    <a href="https://plane.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="ADS-B Decoder" title="ADS-B Decoder" style="left:12.44%;top:43.02%;width:41.78%;height:4.16%"></a>
+    <a href="https://archive.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="Nepal Archives" title="Nepal Archives" style="left:12.44%;top:47.65%;width:33.44%;height:4.16%"></a>
+    <a href="https://sonde.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="Sonde Tracker" title="Sonde Tracker" style="left:12.44%;top:52.27%;width:35.44%;height:4.16%"></a>
+    <a href="https://ping.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="Ping Pilot" title="Ping Pilot" style="left:12.44%;top:56.90%;width:33.22%;height:4.16%"></a>
+    <a href="https://github.com/sakul7-stack/Turrett" target="_blank" rel="noopener" aria-label="Object Turret" title="Object Turret" style="left:12.44%;top:61.53%;width:37.33%;height:3.80%"></a>
+    <a href="https://3d.kushal-kc.com.np/" target="_blank" rel="noopener" aria-label="3D Renderer" title="3D Renderer" style="left:12.44%;top:66.16%;width:38.78%;height:3.92%"></a>
+    <a href="cv.pdf" download="Kushal-KC-CV.pdf" aria-label="Download CV" title="Download CV" style="left:12.44%;top:71.61%;width:41.00%;height:3.25%"></a>
+</main>
+<section class="about">
+<h2>About Kushal K.C.</h2>
+<p>Kushal K.C. (Kushal KC) is an undergraduate Computer Engineering student at Pulchowk Campus, Institute of Engineering, Tribhuvan University (IOE-TU), Nepal. He builds embedded systems and web projects, including radio-frequency receivers and live tracking dashboards for aircraft and weather balloons.</p>
+<p>His projects include a real-time ADS-B plane tracker and decoder, a radiosonde weather-balloon tracker, a daily Nepal newspaper and social media archive, a website monitoring tool, a 3D model viewer, and a lightweight web browser. He is interested in embedded systems, software-defined radio, aviation tracking, and web development.</p>
+<ul>
+<li><a href="https://plane.kushal-kc.com.np/">ADS-B plane tracker</a></li>
+<li><a href="https://sonde.kushal-kc.com.np/">Radiosonde tracker</a></li>
+<li><a href="https://archive.kushal-kc.com.np/">Nepal newspaper archive</a></li>
+<li><a href="https://ping.kushal-kc.com.np/">Ping Pilot website monitor</a></li>
+<li><a href="https://blog.kushal-kc.com.np/">Blog</a></li>
+<li><a href="https://github.com/sakul7-stack">GitHub — sakul7-stack</a></li>
+</ul>
+</section>
 </body>
 </html>
