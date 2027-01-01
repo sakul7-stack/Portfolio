@@ -1,0 +1,11 @@
+{
+  // Static-assets-only Worker: serves the files in this repo as-is.
+  // Name matches the existing manually-deployed Worker so the
+  // kushal-kc.com.np custom domain stays attached after switching
+  // to Git-based deploys (Workers Builds runs `npx wrangler deploy`).
+  "name": "shiny-salad-4c43",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "."
+  }
+}
